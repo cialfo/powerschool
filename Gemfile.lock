@@ -8,12 +8,16 @@ PATH
 GEM
   remote: https://rubygems.org/
   specs:
-    httparty (0.13.3)
-      json (~> 1.8)
+    bigdecimal (4.1.4)
+    csv (3.3.7)
+    httparty (0.24.0)
+      csv
+      mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
-    json (1.8.2)
+    mini_mime (1.1.5)
     multi_json (1.11.0)
-    multi_xml (0.5.5)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
 
 PLATFORMS
   ruby
